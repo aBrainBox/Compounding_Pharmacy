@@ -40,11 +40,11 @@
 }
 
 [data-theme="dark"] .btn-primary {
-    color: var(--ivory) !important;
+    color: #ffffff !important;
 }
 
 [data-theme="dark"] .btn-primary i {
-    color: var(--ivory) !important;
+    color: #ffffff !important;
 }
 
 [data-theme="dark"] .back-to-top {
@@ -131,4 +131,22 @@
 /* Fix brewing step numbers readability in dark mode */
 [data-theme="dark"] .brewing-step-num {
     color: #0A292D !important;
+}
+
+/* Fix browser date picker calendar icon contrast in dark theme */
+[data-theme="dark"] input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+    cursor: pointer;
+}
+
+/* Fix card body descriptions readability and contrast in dark mode */
+[data-theme="dark"] .product-card-body p,
+[data-theme="dark"] .feature-card p {
+    color: var(--text-secondary) !important;
+}
+
+/* Ensure section gold dividers have perfect contrast in dark mode */
+[data-theme="dark"] .divider-gold {
+    background: linear-gradient(90deg, var(--gold-light), #ffffff) !important;
+    opacity: 0.9;
 }
